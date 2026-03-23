@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/clear.png</file>
+        <file>icon/record.png</file>
+        <file>icon/close.png</file>
+        <file>icon/open.png</file>
+        <file>icon/time.png</file>
+        <file>icon/back.png</file>
+        <file>icon/logo.png</file>
+        <file>icon/time1.png</file>
+    </qresource>
+</RCC>
